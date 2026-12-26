@@ -8,6 +8,7 @@
   <a href="https://www.npmjs.com/package/@newsmcp/server"><img src="https://img.shields.io/npm/v/@newsmcp/server?style=flat-square&color=cb3837" alt="npm @newsmcp/server"></a>
   <a href="https://www.npmjs.com/package/@newsmcp/openclaw"><img src="https://img.shields.io/npm/v/@newsmcp/openclaw?style=flat-square&color=cb3837" alt="npm @newsmcp/openclaw"></a>
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="MIT"></a>
+  <a href="https://www.tensorblock.co/mcp/servers/github-pranciskus-newsmcp-0a10c51b"><img src="https://mcp-index.tensorblock.co/v1/servers/github-pranciskus-newsmcp-0a10c51b/badge.svg" alt="Indexed on TensorBlock MCP Index" /></a>
 </p>
 
 ---
